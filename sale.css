@@ -172,3 +172,56 @@ height: 85%;;
 width: 100%;;
 background-color: chocolate;
 }
+/* Tablet */
+@media (max-width: 768px) {
+    #header {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+
+    #content {
+        flex-direction: column;
+    }
+
+    #box1, #box2 {
+        width: 100%;
+    }
+
+    #box2 img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #header {
+        gap: 10px;
+        height: auto;
+    }
+
+    #header .text {
+        font-size: 12px;
+    }
+
+    #box1 h1 {
+        font-size: 28px;
+    }
+
+    #box1 p {
+        font-size: 14px;
+    }
+
+    #btns {
+        flex-wrap: wrap;
+    }
+
+    #heading h1 {
+        font-size: 20px;
+    }
+
+    #strip p {
+        font-size: 13px;
+    }
+}
