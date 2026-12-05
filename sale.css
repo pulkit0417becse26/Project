@@ -225,3 +225,63 @@ background-color: chocolate;
         font-size: 13px;
     }
 }
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+@media (max-width: 480px) {
+    #header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        height: auto;
+        padding: 10px 12px;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: clip;
+    }
+
+    /* Replace with your logo's actual selector if different */
+    #header img,
+    #header svg,
+    #header .logo {
+        max-width: 48px;
+        height: auto;
+    }
+
+    #header .text {
+        font-size: 12px;
+    }
+
+    #box1 {
+        position: relative;
+        color: #ffffff;
+    }
+
+    #box1 h1 {
+        font-size: 24px;
+        line-height: 1.25;
+        color: #ffffff;
+    }
+
+    #box1 p {
+        font-size: 14px;
+        line-height: 1.5;
+        color: #f1f5f9;
+    }
+
+    #btns {
+        flex-wrap: wrap;
+    }
+
+    #heading h1 {
+        font-size: 20px;
+    }
+
+    #strip p {
+        font-size: 13px;
+    }
+}
